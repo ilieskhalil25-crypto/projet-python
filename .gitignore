@@ -1,6 +1,8 @@
-﻿.claude/
+.claude/
 CLAUDE.md
 venv/
 __pycache__/
 .env
 .venv/
+rapport.csv
+rapport.json

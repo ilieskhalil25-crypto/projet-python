@@ -1,0 +1,308 @@
+reference,client,ville,code_postal,produit,quantite,prix_unitaire,date
+CMD-1000,Thomas Leroy,Dijon,21000,Enceintes,2,44.50,2026-02-05
+CMD-1001,Laura Martin,Bordeaux,33000,Casque audio,4,79.90,2026-02-17
+CMD-1002,Sarah Simon,La Rochelle,17000,Station d'accueil,2,129.90,2026-04-13
+CMD-1003,Claire Fontaine,Avignon,84000,Souris sans fil,2,34.50,2026-01-08
+CMD-1004,Claire Moreau,Poitiers,86000,Station d'accueil,2,129.90,2026-01-24
+CMD-1005,Nicolas Dubois,Nice,06000,Disque SSD 1To,2,109.00,2026-04-27
+CMD-1006,Alice Simon,Caen,14000,Casque audio,3,79.90,2026-04-03
+CMD-1007,Thomas Lambert,Colmar,68000,Ecran 27 pouces,2,249.00,2026-05-03
+CMD-1008,Sarah Bonnet,Le Havre,76600,Ecran 27 pouces,4,249.00,2026-04-19
+CMD-1009,Sophie Petit,Limoges,87000,Tapis de souris,1,14.90,2026-04-28
+CMD-1010,Paul Lambert,Bayonne,64100,Souris sans fil,2,34.50,2026-03-23
+CMD-1011,Paul Fontaine,Besancon,25000,Cable HDMI,1,12.50,2026-02-10
+CMD-1012,Julien Laurent,Limoges,87000,Tapis de souris,3,14.90,2026-05-03
+CMD-1013,Lucas Michel,Orleans,45000,Casque audio,1,79.90,2026-03-10
+CMD-1014,Maxime Petit,Marseille,13001,Disque SSD 1To,1,109.00,2026-03-13
+CMD-1015,Marie Petit,Avignon,84000,Souris sans fil,1,34.50,2026-01-22
+CMD-1087,Claire Garcia,Toulouse,31000,Disque SSD 1To,4,109.00,2026-03-23
+CMD-1016,Emma Petit,Amiens,80000,Souris sans fil,1,34.50,2026-04-26
+CMD-1017,Sarah Bonnet,Valence,26000,Disque SSD 1To,1,109.00,2026-04-05
+CMD-1018,Hugo Moreau,Poitiers,86000,Disque SSD 1To,1,109.00,2026-01-19
+CMD-1019,Alice Vincent,Marseille,13001,Souris sans fil,3,34.50,2026-05-04
+CMD-1020,Adrien Leroy,Lille,59000,Tapis de souris,2,14.90,2026-02-23
+CMD-1021,Sarah Moreau,Le Havre,76600,Clavier mecanique,1,89.90,2026-04-11
+CMD-1022,Pierre Simon,Amiens,80000,Enceintes,1,44.50,2026-01-12
+CMD-1023,Antoine Petit,Toulouse,31000,Cable HDMI,1,12.50,2026-05-28
+CMD-1024,Marie Chevalier,Caen,14000,Disque SSD 1To,2,109.00,2026-01-04
+CMD-1025,Laura Moreau,Dijon,21000,Station d'accueil,4,129.90,2026-02-16
+CMD-1026,Sophie Bonnet,Montpellier,34000,Cable HDMI,3,12.50,2026-06-15
+CMD-1027,Sarah Fournier,Besancon,25000,Support ecran,1,39.00,2026-04-23
+CMD-1028,Thomas Bonnet,Rouen,76000,Station d'accueil,1,129.90,2026-02-02
+CMD-1029,Adrien Chevalier,Strasbourg,67000,Souris sans fil,1,34.50,2026-01-24
+CMD-1030,Alice Leroy,Lyon,69002,Chargeur USB-C,1,24.90,2026-04-27
+CMD-1031,Marie Fontaine,Bayonne,64100,Tapis de souris,4,14.90,2026-05-23
+CMD-1032,Alice Simon,Dijon,21000,Enceintes,2,44.50,2026-06-13
+CMD-1033,Emma Fournier,Paris,75001,Webcam HD,2,59.00,2026-01-10
+CMD-1034,Maxime Vincent,Dijon,21000,Chargeur USB-C,1,24.90,2026-05-03
+CMD-1035,Hugo Moreau,Metz,57000,Tapis de souris,1,14.90,2026-03-21
+CMD-1036,Hugo Simon,Le Havre,76600,Station d'accueil,1,129.90,2026-05-13
+CMD-1037,Alice Vincent,Limoges,87000,Disque SSD 1To,2,109.00,2026-06-13
+CMD-1038,Marie Lambert,Bayonne,64100,Cable HDMI,1,12.50,2026-04-22
+CMD-1039,Antoine Leroy,Chambery,73000,Tapis de souris,4,14.90,2026-03-03
+CMD-1040,Nicolas Chevalier,Perpignan,66000,Support ecran,4,39.00,2026-04-09
+CMD-1041,Claire Michel,Tours,37000,Webcam HD,1,59.00,2026-05-26
+CMD-1042,Alice Bonnet,Poitiers,86000,Casque audio,1,79.90,2026-02-08
+CMD-1043,Alice Simon,Angers,49000,Casque audio,4,79.90,2026-05-26
+CMD-1044,Laura Leroy,Rouen,76000,Station d'accueil,4,129.90,2026-01-04
+CMD-1045,Camille Chevalier,Rennes,35000,Cable HDMI,2,12.50,2026-02-02
+CMD-1046,Chloe Bonnet,Le Havre,76600,Chargeur USB-C,1,24.90,2026-01-03
+CMD-1047,Paul Leroy,Limoges,87000,Cable HDMI,1,12.50,2026-05-05
+CMD-1048,Paul Leroy,Metz,57000,Clavier mecanique,4,89.90,2026-02-03
+CMD-1049,Lucas Garcia,Dijon,21000,Support ecran,1,39.00,2026-03-20
+CMD-1050,Adrien Vincent,Orleans,45000,Enceintes,1,44.50,2026-01-17
+CMD-1051,Sophie Girard,Versailles,78000,Ecran 27 pouces,1,249.00,2026-04-09
+CMD-1052,Hugo Petit,Nice,06000,Souris sans fil,2,34.50,2026-01-08
+CMD-1053,Thomas Rousseau,Caen,14000,Support ecran,1,39.00,2026-01-04
+CMD-1054,Hugo Laurent,Reims,51100,Ecran 27 pouces,2,249.00,2026-03-21
+CMD-1055,Julie Durand,Besancon,25000,Station d'accueil,1,129.90,2026-06-19
+CMD-1056,Antoine Petit,Bordeaux,33000,Casque audio,1,79.90,2026-04-07
+CMD-1057,Sarah Chevalier,Bordeaux,33000,Station d'accueil,1,129.90,2026-04-23
+CMD-1058,Paul Blanc,Limoges,87000,Disque SSD 1To,4,109.00,2026-05-14
+CMD-1059,Antoine Garcia,Perpignan,66000,Enceintes,3,44.50,2026-05-28
+CMD-1060,Claire Lambert,Tours,37000,Chargeur USB-C,2,24.90,2026-02-27
+CMD-1061,Marie Blanc,Besancon,25000,Tapis de souris,4,14.90,2026-03-17
+CMD-1062,Pierre Moreau,Chambery,73000,Disque SSD 1To,4,109.00,2026-04-05
+CMD-1063,Alice Garcia,Limoges,87000,Disque SSD 1To,1,109.00,2026-03-02
+CMD-1064,Sophie Martin,Orleans,45000,Disque SSD 1To,3,109.00,2026-05-01
+CMD-1065,Maxime Blanc,Nantes,44000,Ecran 27 pouces,2,249.00,2026-02-19
+CMD-1066,Adrien Vincent,Colmar,68000,Souris sans fil,1,34.50,2026-01-17
+CMD-1067,Pierre Petit,Orleans,45000,Souris sans fil,1,34.50,2026-01-21
+CMD-1068,Paul Girard,Angers,49000,Station d'accueil,1,129.90,2026-03-19
+CMD-1069,Sophie Roux,Rouen,76000,Support ecran,3,39.00,2026-01-22
+CMD-1070,Pierre Vincent,Toulouse,31000,Clavier mecanique,1,89.90,2026-03-17
+CMD-1071,Claire Martin,Annecy,74000,Tapis de souris,1,14.90,2026-02-10
+CMD-1072,Claire Bonnet,Pau,64000,Support ecran,1,39.00,2026-06-19
+CMD-1073,Chloe Leroy,Limoges,87000,Webcam HD,2,59.00,2026-04-28
+CMD-1074,Sarah Moreau,Perpignan,66000,Chargeur USB-C,2,24.90,2026-02-11
+CMD-1075,Paul Lambert,Rouen,76000,Support ecran,2,39.00,2026-04-22
+CMD-1076,Sarah Petit,Valence,26000,Disque SSD 1To,1,109.00,2026-05-18
+CMD-1077,Julien Garcia,Lille,59000,Tapis de souris,4,14.90,2026-01-02
+CMD-1078,Marie Moreau,Grenoble,38000,Ecran 27 pouces,3,249.00,2026-03-13
+CMD-1079,Emma Roux,Paris,75001,Clavier mecanique,2,89.90,2026-02-23
+CMD-1080,Sophie Blanc,Lyon,69002,Clavier mecanique,3,89.90,2026-06-01
+CMD-1966,,Perpignan,66000,Casque audio,1,79.90,2026-02-18
+CMD-1081,Marie Roux,Amiens,80000,Chargeur USB-C,1,24.90,2026-01-01
+CMD-1082,Nicolas Fontaine,Metz,57000,Souris sans fil,2,34.50,2026-01-08
+CMD-1083,Maxime Moreau,Besancon,25000,Casque audio,2,79.90,2026-06-25
+CMD-1084,Paul Chevalier,Versailles,78000,Tapis de souris,1,14.90,2026-02-03
+CMD-1085,Marie Martin,Versailles,78000,Chargeur USB-C,1,24.90,2026-04-09
+CMD-1086,Antoine Laurent,Limoges,87000,Souris sans fil,4,34.50,2026-03-16
+CMD-1087,Claire Garcia,Toulouse,31000,Disque SSD 1To,4,109.00,2026-03-23
+CMD-1088,Marie Simon,Chambery,73000,Webcam HD,2,59.00,2026-04-01
+CMD-1089,Pierre Durand,Le Havre,76600,Souris sans fil,4,34.50,2026-06-25
+CMD-1090,Paul Fontaine,Metz,57000,Casque audio,3,79.90,2026-04-03
+CMD-1091,Paul Chevalier,Quimper,29000,Chargeur USB-C,2,24.90,2026-05-15
+CMD-1092,Lucas Fontaine,Bordeaux,33000,Cable HDMI,1,12.50,2026-01-16
+CMD-1093,Lucas Girard,Caen,14000,Cable HDMI,1,12.50,2026-02-18
+CMD-1094,Sarah Michel,Bayonne,64100,Casque audio,1,79.90,2026-02-23
+CMD-1095,Lucas Chevalier,Nice,06000,Station d'accueil,1,129.90,2026-02-19
+CMD-1939,Antoine Martin,Quimper,29000,Souris sans fil,2,,2026-04-17
+CMD-1096,Hugo Moreau,Avignon,84000,Clavier mecanique,1,89.90,2026-03-13
+CMD-1097,Chloe Girard,Strasbourg,67000,Disque SSD 1To,3,109.00,2026-06-28
+CMD-1098,Marie Martin,Bayonne,64100,Clavier mecanique,2,89.90,2026-05-11
+CMD-1099,Emma Vincent,Paris,75001,Support ecran,2,39.00,2026-05-23
+CMD-1925,Julie Dubois,Valence,26000,Casque audio,0,79.90,2026-01-25
+CMD-1100,Nicolas Dubois,Annecy,74000,Cable HDMI,1,12.50,2026-02-20
+CMD-1101,Marie Laurent,Pau,64000,Webcam HD,1,59.00,2026-01-18
+CMD-1102,Emma Lambert,Nice,06000,Clavier mecanique,1,89.90,2026-04-12
+CMD-1103,Thomas Lambert,Bayonne,64100,Ecran 27 pouces,2,249.00,2026-03-24
+CMD-1104,Thomas Fontaine,La Rochelle,17000,Cable HDMI,4,12.50,2026-05-08
+CMD-1105,Pierre Petit,Besancon,25000,Chargeur USB-C,2,24.90,2026-05-15
+CMD-1106,Antoine Roux,Strasbourg,67000,Cable HDMI,2,12.50,2026-06-17
+CMD-1048,Paul Leroy,Metz,57000,Clavier mecanique,4,89.90,2026-02-03
+CMD-1092,Lucas Fontaine,Bordeaux,33000,Cable HDMI,1,12.50,2026-01-16
+CMD-1107,Nicolas Bonnet,Limoges,87000,Cable HDMI,2,12.50,2026-05-13
+CMD-1965,,Bayonne,64100,Disque SSD 1To,1,109.00,2026-04-28
+CMD-1108,Paul Vincent,Quimper,29000,Ecran 27 pouces,1,249.00,2026-06-06
+CMD-1109,Claire Leroy,Chambery,73000,Clavier mecanique,3,89.90,2026-05-13
+CMD-1110,Pierre Bonnet,Angers,49000,Tapis de souris,4,14.90,2026-06-23
+CMD-1111,Julie Leroy,Limoges,87000,Support ecran,1,39.00,2026-05-16
+CMD-1112,Julien Moreau,Limoges,87000,Souris sans fil,1,34.50,2026-01-13
+CMD-1941,Emma Leroy,Rennes,35000,Enceintes,1,-15.00,2026-01-25
+CMD-1010,Paul Lambert,Bayonne,64100,Souris sans fil,2,34.50,2026-03-23
+CMD-1113,Sarah Laurent,Reims,51100,Ecran 27 pouces,3,249.00,2026-03-16
+CMD-1114,Camille Fontaine,Le Havre,76600,Station d'accueil,1,129.90,2026-04-25
+CMD-1115,Pierre Blanc,Orleans,45000,Webcam HD,1,59.00,2026-05-17
+CMD-1116,Paul Michel,Marseille,13001,Cable HDMI,1,12.50,2026-06-15
+CMD-1117,Maxime Blanc,Caen,14000,Souris sans fil,1,34.50,2026-04-07
+CMD-1926,Julie Lambert,Avignon,84000,Support ecran,-2,39.00,2026-02-07
+CMD-1118,Camille Vincent,Pau,64000,Souris sans fil,3,34.50,2026-02-28
+CMD-1940,Claire Garcia,Avignon,84000,Tapis de souris,4,gratuit,2026-03-23
+CMD-1119,Alice Girard,Bordeaux,33000,Disque SSD 1To,2,109.00,2026-06-11
+CMD-1120,Maxime Durand,Bayonne,64100,Souris sans fil,4,34.50,2026-04-13
+CMD-1121,Marie Michel,Nice,06000,Support ecran,1,39.00,2026-04-08
+CMD-1122,Marie Fontaine,Bayonne,64100,Tapis de souris,4,14.90,2026-02-22
+CMD-1123,Alice Roux,Paris,75001,Enceintes,1,44.50,2026-02-03
+CMD-1124,Lucas Fournier,Quimper,29000,Disque SSD 1To,3,109.00,2026-02-10
+CMD-1125,Julie Petit,Paris,75001,Cable HDMI,1,12.50,2026-02-05
+CMD-1126,Laura Leroy,Lille,59000,Station d'accueil,1,129.90,2026-05-28
+CMD-1127,Chloe Lambert,Pau,64000,Support ecran,1,39.00,2026-04-03
+CMD-1128,Hugo Dubois,Versailles,78000,Enceintes,2,44.50,2026-02-24
+CMD-1129,Adrien Vincent,Colmar,68000,Chargeur USB-C,1,24.90,2026-05-01
+CMD-1952,Pierre Bonnet,  VANNES  , 56000 ,Station d'accueil,2,129.90,2026-06-27
+CMD-1130,Paul Dubois,Versailles,78000,Clavier mecanique,3,89.90,2026-06-09
+,,,,,,,
+CMD-1131,Thomas Fontaine,Reims,51100,Cable HDMI,1,12.50,2026-04-18
+CMD-1132,Sophie Laurent,Lyon,69002,Clavier mecanique,3,89.90,2026-03-04
+CMD-1133,Julien Vincent,Rouen,76000,Enceintes,4,44.50,2026-06-17
+CMD-1134,Marie Fontaine,Nantes,44000,Casque audio,4,79.90,2026-06-28
+CMD-1135,Camille Simon,Angers,49000,Webcam HD,1,59.00,2026-04-21
+CMD-1136,Sophie Fontaine,Lyon,69002,Souris sans fil,4,34.50,2026-03-14
+CMD-1137,Alice Fournier,Tours,37000,Casque audio,1,79.90,2026-03-11
+CMD-1138,Hugo Petit,Chambery,73000,Ecran 27 pouces,4,249.00,2026-03-20
+CMD-1139,Alice Dubois,Lyon,69002,Support ecran,1,39.00,2026-01-24
+CMD-1140,Sophie Garcia,Cholet,49300,Cable HDMI,4,12.50,2026-05-10
+CMD-1141,Thomas Fontaine,Vannes,56000,Cable HDMI,1,12.50,2026-02-01
+CMD-1142,Claire Vincent,Bayonne,64100,Ecran 27 pouces,1,249.00,2026-04-09
+CMD-1143,Chloe Bonnet,Amiens,80000,Support ecran,3,39.00,2026-03-05
+CMD-1144,Julien Roux,Cholet,49300,Support ecran,1,39.00,2026-05-25
+CMD-1145,Camille Garcia,Nantes,44000,Tapis de souris,1,14.90,2026-06-19
+CMD-1146,Camille Blanc,Caen,14000,Tapis de souris,1,14.90,2026-01-09
+CMD-1147,Sarah Fontaine,La Rochelle,17000,Support ecran,2,39.00,2026-06-21
+CMD-1148,Julien Dubois,Le Havre,76600,Clavier mecanique,3,89.90,2026-02-01
+CMD-1149,Laura Rousseau,Caen,14000,Enceintes,2,44.50,2026-02-21
+CMD-1150,Laura Fontaine,Valence,26000,Casque audio,2,79.90,2026-03-15
+CMD-1151,Nicolas Fournier,Colmar,68000,Disque SSD 1To,2,109.00,2026-06-27
+CMD-1152,Julien Fournier,Chambery,73000,Enceintes,2,44.50,2026-04-27
+CMD-1153,Marie Laurent,Bayonne,64100,Chargeur USB-C,1,24.90,2026-06-18
+CMD-1154,Lucas Michel,Quimper,29000,Ecran 27 pouces,2,249.00,2026-03-14
+CMD-1155,Hugo Laurent,Quimper,29000,Enceintes,4,44.50,2026-01-17
+CMD-1156,Emma Dubois,Poitiers,86000,Disque SSD 1To,2,109.00,2026-04-09
+CMD-1157,Antoine Vincent,Perpignan,66000,Cable HDMI,1,12.50,2026-05-28
+CMD-1158,Marie Dubois,Rennes,35000,Support ecran,1,39.00,2026-02-25
+CMD-1159,Nicolas Durand,Nancy,54000,Cable HDMI,2,12.50,2026-05-08
+CMD-1160,Pierre Leroy,Brest,29200,Webcam HD,1,59.00,2026-06-05
+CMD-1161,Alice Michel,Rouen,76000,Souris sans fil,2,34.50,2026-05-23
+CMD-1162,Thomas Moreau,Strasbourg,67000,Support ecran,2,39.00,2026-02-22
+CMD-1163,Sophie Blanc,Orleans,45000,Webcam HD,1,59.00,2026-03-24
+CMD-1164,Laura Martin,Toulouse,31000,Chargeur USB-C,3,24.90,2026-02-23
+CMD-1165,Lucas Dubois,Lyon,69002,Station d'accueil,2,129.90,2026-04-12
+CMD-1166,Hugo Rousseau,Rouen,76000,Cable HDMI,3,12.50,2026-03-15
+CMD-1167,Julie Laurent,Poitiers,86000,Ecran 27 pouces,1,249.00,2026-01-14
+CMD-1168,Thomas Bonnet,Caen,14000,Casque audio,3,79.90,2026-04-17
+CMD-1169,Claire Girard,Limoges,87000,Casque audio,1,79.90,2026-03-27
+CMD-1170,Marie Laurent,Toulouse,31000,Clavier mecanique,1,89.90,2026-01-14
+CMD-1171,Pierre Chevalier,Vannes,56000,Souris sans fil,4,34.50,2026-01-27
+CMD-1172,Pierre Leroy,Cholet,49300,Cable HDMI,1,12.50,2026-04-06
+CMD-1173,Julien Vincent,Lyon,69002,Tapis de souris,1,14.90,2026-01-10
+CMD-1914,Thomas Vincent,Rouen,,Casque audio,1,79.90,2026-04-24
+CMD-1174,Chloe Rousseau,Nantes,44000,Webcam HD,1,59.00,2026-03-17
+CMD-1175,Chloe Garcia,Dijon,21000,Casque audio,1,79.90,2026-02-03
+CMD-1176,Maxime Moreau,Toulouse,31000,Souris sans fil,2,34.50,2026-03-18
+CMD-1177,Paul Lambert,Bordeaux,33000,Support ecran,4,39.00,2026-04-11
+CMD-1178,Julie Fournier,Nancy,54000,Station d'accueil,3,129.90,2026-05-16
+CMD-1179,Hugo Lambert,Caen,14000,Disque SSD 1To,1,109.00,2026-03-14
+CMD-1180,Claire Leroy,Pau,64000,Clavier mecanique,3,89.90,2026-01-08
+CMD-1181,Thomas Martin,Vannes,56000,Cable HDMI,1,12.50,2026-02-26
+CMD-1953,Emma Roux,  ROUEN  , 76000 ,Souris sans fil,1,34.50,2026-03-23
+CMD-1182,Chloe Garcia,Montpellier,34000,Cable HDMI,1,12.50,2026-04-17
+CMD-1183,Hugo Lambert,Grenoble,38000,Souris sans fil,1,34.50,2026-03-18
+CMD-1184,Hugo Petit,Lille,59000,Cable HDMI,2,12.50,2026-03-12
+CMD-1185,Nicolas Martin,Avignon,84000,Webcam HD,1,59.00,2026-06-24
+CMD-1186,Sarah Durand,Dijon,21000,Support ecran,2,39.00,2026-02-18
+CMD-1187,Chloe Bonnet,Bordeaux,33000,Cable HDMI,1,12.50,2026-03-06
+CMD-1188,Hugo Girard,Reims,51100,Cable HDMI,1,12.50,2026-04-22
+CMD-1189,Adrien Martin,Cholet,49300,Disque SSD 1To,3,109.00,2026-02-01
+CMD-1190,Chloe Moreau,La Rochelle,17000,Souris sans fil,4,34.50,2026-03-05
+CMD-1191,Hugo Petit,Versailles,78000,Webcam HD,1,59.00,2026-01-02
+CMD-1192,Thomas Fontaine,Poitiers,86000,Enceintes,1,44.50,2026-03-14
+CMD-1193,Sophie Bonnet,Paris,75001,Cable HDMI,1,12.50,2026-06-16
+CMD-1194,Laura Michel,Bordeaux,33000,Webcam HD,2,59.00,2026-06-17
+CMD-1195,Camille Simon,Metz,57000,Enceintes,2,44.50,2026-03-10
+CMD-1196,Hugo Garcia,Rennes,35000,Disque SSD 1To,1,109.00,2026-01-06
+CMD-1197,Sophie Chevalier,Marseille,13001,Ecran 27 pouces,2,249.00,2026-05-09
+CMD-1198,Marie Rousseau,Cholet,49300,Station d'accueil,2,129.90,2026-06-05
+CMD-1199,Claire Fontaine,Poitiers,86000,Enceintes,1,44.50,2026-06-02
+CMD-1200,Antoine Bonnet,Le Havre,76600,Cable HDMI,3,12.50,2026-05-14
+CMD-1201,Camille Moreau,Nantes,44000,Cable HDMI,1,12.50,2026-01-25
+CMD-1202,Thomas Girard,Bordeaux,33000,Webcam HD,2,59.00,2026-02-22
+CMD-1203,Sarah Garcia,Lille,59000,Station d'accueil,3,129.90,2026-03-25
+CMD-1109,Claire Leroy,Chambery,73000,Clavier mecanique,3,89.90,2026-05-13
+CMD-1204,Maxime Fontaine,Poitiers,86000,Casque audio,1,79.90,2026-04-13
+CMD-1205,Chloe Michel,Amiens,80000,Clavier mecanique,2,89.90,2026-03-08
+CMD-1206,Chloe Fontaine,Nantes,44000,Station d'accueil,1,129.90,2026-05-02
+CMD-1207,Sophie Durand,Reims,51100,Enceintes,1,44.50,2026-06-11
+CMD-1208,Julie Martin,Rouen,76000,Webcam HD,3,59.00,2026-02-22
+CMD-1209,Alice Chevalier,Chambery,73000,Enceintes,4,44.50,2026-01-15
+CMD-1069,Sophie Roux,Rouen,76000,Support ecran,3,39.00,2026-01-22
+CMD-1210,Antoine Durand,Marseille,13001,Enceintes,1,44.50,2026-04-05
+CMD-1211,Julien Vincent,Nancy,54000,Chargeur USB-C,1,24.90,2026-06-26
+CMD-1212,Emma Leroy,Bordeaux,33000,Enceintes,1,44.50,2026-05-02
+CMD-1954,Adrien Rousseau,  AMIENS  , 80000 ,Enceintes,3,44.50,2026-06-03
+CMD-1213,Alice Petit,Grenoble,38000,Cable HDMI,2,12.50,2026-03-16
+CMD-1214,Laura Lambert,Lille,59000,Cable HDMI,3,12.50,2026-05-20
+CMD-1215,Camille Chevalier,Dijon,21000,Tapis de souris,3,14.90,2026-04-22
+CMD-1216,Alice Rousseau,Bayonne,64100,Enceintes,1,44.50,2026-01-05
+CMD-1217,Nicolas Simon,Strasbourg,67000,Support ecran,3,39.00,2026-06-14
+CMD-1218,Antoine Garcia,Marseille,13001,Chargeur USB-C,1,24.90,2026-04-05
+CMD-1219,Julien Dubois,Strasbourg,67000,Cable HDMI,1,12.50,2026-06-01
+CMD-1220,Nicolas Bonnet,Perpignan,66000,Ecran 27 pouces,1,249.00,2026-01-19
+CMD-1221,Pierre Girard,Bayonne,64100,Ecran 27 pouces,2,249.00,2026-03-10
+CMD-1222,Pierre Durand,Cholet,49300,Enceintes,1,44.50,2026-05-03
+CMD-1223,Thomas Leroy,Orleans,45000,Disque SSD 1To,2,109.00,2026-02-18
+CMD-1224,Alice Roux,Pau,64000,Disque SSD 1To,3,109.00,2026-04-08
+CMD-1225,Sophie Rousseau,Chambery,73000,Ecran 27 pouces,3,249.00,2026-02-02
+CMD-1226,Julie Fontaine,Montpellier,34000,Webcam HD,1,59.00,2026-03-20
+CMD-1227,Thomas Rousseau,Reims,51100,Tapis de souris,2,14.90,2026-03-07
+CMD-1228,Alice Garcia,Angers,49000,Casque audio,4,79.90,2026-05-08
+CMD-1229,Julie Vincent,Orleans,45000,Casque audio,3,79.90,2026-04-06
+CMD-1230,Laura Simon,Reims,51100,Tapis de souris,1,14.90,2026-06-04
+CMD-1231,Claire Durand,Toulouse,31000,Cable HDMI,2,12.50,2026-02-03
+CMD-1232,Maxime Leroy,Orleans,45000,Cable HDMI,4,12.50,2026-04-06
+CMD-1233,Laura Lambert,Montpellier,34000,Chargeur USB-C,3,24.90,2026-05-09
+CMD-1234,Paul Petit,Cholet,49300,Casque audio,1,79.90,2026-05-18
+CMD-1235,Pierre Lambert,Paris,75001,Webcam HD,1,59.00,2026-05-01
+CMD-1236,Claire Bonnet,Nancy,54000,Souris sans fil,3,34.50,2026-06-28
+CMD-1237,Camille Michel,Lille,59000,Tapis de souris,1,14.90,2026-04-19
+CMD-1238,Julie Leroy,Lille,59000,Casque audio,1,79.90,2026-03-19
+CMD-1239,Alice Fournier,Quimper,29000,Clavier mecanique,2,89.90,2026-04-10
+CMD-1240,Alice Girard,Rennes,35000,Station d'accueil,3,129.90,2026-02-11
+CMD-1241,Camille Durand,Annecy,74000,Enceintes,3,44.50,2026-05-16
+CMD-1242,Sophie Chevalier,Brest,29200,Webcam HD,2,59.00,2026-05-10
+CMD-1167,Julie Laurent,Poitiers,86000,Ecran 27 pouces,1,249.00,2026-01-14
+CMD-1243,Nicolas Laurent,Limoges,87000,Webcam HD,3,59.00,2026-06-18
+CMD-1244,Sarah Michel,Le Havre,76600,Ecran 27 pouces,1,249.00,2026-05-14
+CMD-1928,Julie Durand,La Rochelle,17000,Enceintes,,44.50,2026-03-07
+CMD-1245,Pierre Fournier,Strasbourg,67000,Souris sans fil,3,34.50,2026-05-06
+CMD-1246,Sarah Laurent,Toulouse,31000,Ecran 27 pouces,2,249.00,2026-01-28
+CMD-1247,Sophie Bonnet,Nice,06000,Casque audio,2,79.90,2026-02-14
+CMD-1248,Thomas Roux,Le Havre,76600,Webcam HD,1,59.00,2026-03-11
+CMD-1927,Camille Martin,Caen,14000,Ecran 27 pouces,deux,249.00,2026-06-07
+CMD-1249,Paul Petit,Annecy,74000,Webcam HD,2,59.00,2026-03-21
+CMD-1250,Hugo Laurent,Marseille,13001,Clavier mecanique,2,89.90,2026-02-10
+CMD-1251,Marie Blanc,Metz,57000,Support ecran,4,39.00,2026-06-03
+CMD-1252,Camille Fontaine,Amiens,80000,Support ecran,1,39.00,2026-06-27
+CMD-1253,Antoine Simon,Colmar,68000,Chargeur USB-C,1,24.90,2026-04-23
+CMD-1254,Emma Leroy,Angers,49000,Ecran 27 pouces,1,249.00,2026-04-28
+CMD-1255,Adrien Fournier,Lyon,69002,Station d'accueil,2,129.90,2026-01-23
+CMD-1256,Camille Chevalier,Marseille,13001,Webcam HD,3,59.00,2026-04-04
+CMD-1257,Chloe Rousseau,La Rochelle,17000,Tapis de souris,1,14.90,2026-03-19
+CMD-1258,Nicolas Rousseau,Dijon,21000,Support ecran,1,39.00,2026-01-24
+CMD-1259,Claire Simon,Dijon,21000,Webcam HD,2,59.00,2026-01-06
+CMD-1260,Maxime Durand,Besancon,25000,Chargeur USB-C,4,24.90,2026-04-14
+CMD-1261,Alice Blanc,Strasbourg,67000,Souris sans fil,1,34.50,2026-06-05
+CMD-1262,Julien Lambert,Lille,59000,Casque audio,4,79.90,2026-05-01
+CMD-1263,Lucas Fournier,Brest,29200,Clavier mecanique,2,89.90,2026-05-10
+CMD-1264,Emma Rousseau,Chambery,73000,Cable HDMI,4,12.50,2026-03-22
+CMD-1265,Nicolas Leroy,Poitiers,86000,Disque SSD 1To,1,109.00,2026-03-21
+,,,,,,,
+CMD-1266,Antoine Martin,Marseille,13001,Casque audio,3,79.90,2026-02-03
+CMD-1911,Sophie Martin,Brest,3100,Support ecran,1,39.00,2026-05-27
+CMD-1267,Sophie Laurent,Besancon,25000,Tapis de souris,2,14.90,2026-06-01
+CMD-1268,Laura Leroy,Chambery,73000,Casque audio,1,79.90,2026-04-25
+CMD-1913,Julie Leroy,Versailles,abcde,Support ecran,2,39.00,2026-03-24
+CMD-1269,Thomas Garcia,Besancon,25000,Chargeur USB-C,4,24.90,2026-05-12
+CMD-1270,Julien Girard,Quimper,29000,Support ecran,1,39.00,2026-05-27
+CMD-1271,Sophie Fontaine,Montpellier,34000,Webcam HD,1,59.00,2026-04-26
+CMD-1272,Thomas Blanc,Orleans,45000,Webcam HD,4,59.00,2026-04-24
+CMD-1273,Laura Leroy,Limoges,87000,Support ecran,3,39.00,2026-05-08
+CMD-1274,Julie Martin,Annecy,74000,Souris sans fil,4,34.50,2026-04-08
+CMD-1912,Julien Garcia,Dijon,750010,Webcam HD,1,59.00,2026-04-12
+CMD-1275,Camille Simon,Avignon,84000,Support ecran,2,39.00,2026-05-03
+,,,,,,,
+CMD-1276,Lucas Leroy,Cholet,49300,Chargeur USB-C,2,24.90,2026-01-20
+CMD-1277,Marie Garcia,Caen,14000,Tapis de souris,1,14.90,2026-02-12
+CMD-1278,Julie Vincent,Lille,59000,Enceintes,1,44.50,2026-04-20
+CMD-1910,Nicolas Bonnet,Lyon,690O2,Enceintes,2,44.50,2026-01-21
+CMD-1279,Sophie Fournier,Nice,06000,Webcam HD,2,59.00,2026-03-06
