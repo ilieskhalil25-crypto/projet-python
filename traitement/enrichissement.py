@@ -8,14 +8,14 @@ import requests
 URL = "https://geo.api.gouv.fr/communes"
 
 
-def chercher_communes(code_postal):
+def chercher_communes(code_postal, session):
     """Renvoyer les communes, [] pour un code inconnu et None en cas d'erreur."""
     parametres = {
         "codePostal": code_postal,
         "fields": "nom,codeDepartement,population",
     }
     try:
-        reponse = requests.get(URL, params=parametres, timeout=8)
+        reponse = session.get(URL, params=parametres, timeout=20)
         if reponse.status_code != 200:
             return None
         communes = reponse.json()
@@ -48,11 +48,12 @@ def choisir_commune(communes, ville):
 def enrichir(commandes):
     """Renvoyer les commandes enrichies, les codes en erreur et les codes inconnus."""
     cache = {}
-    for commande in commandes:
-        code = commande["code_postal"]
-        if code not in cache:
-            # Même une erreur ou une liste vide est mémorisée pour ce lancement.
-            cache[code] = chercher_communes(code)
+    with requests.Session() as session:
+        for commande in commandes:
+            code = commande["code_postal"]
+            if code not in cache:
+                # Même une erreur ou une liste vide est mémorisée pour ce lancement.
+                cache[code] = chercher_communes(code, session)
 
     resultat = []
     for commande in commandes:
