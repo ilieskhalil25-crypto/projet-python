@@ -1,4 +1,4 @@
-"""Étape 3 : enrichir les clients avec l'API Recherche d'entreprises."""
+# Étape 3 : enrichir les clients avec l'API Recherche d'entreprises
 
 import requests
 
@@ -7,8 +7,14 @@ URL = "https://recherche-entreprises.api.gouv.fr/search"
 
 def chercher_entreprise(siren):
     # Interroge l'API pour un SIREN. Renvoie le premier résultat ou None.
-    reponse = requests.get(URL, params={"q": siren}, timeout=5)
-    if reponse.status_code != 200:
+    reponse = None
+    for essai in range(3):  # jusqu'à 3 tentatives si le réseau est lent
+        try:
+            reponse = requests.get(URL, params={"q": siren}, timeout=5)
+            break
+        except requests.exceptions.RequestException:  # ajout hors cours
+            reponse = None
+    if reponse is None or reponse.status_code != 200:
         return None
     donnees = reponse.json()
     if len(donnees["results"]) == 0:  # l'API répond, mais ne connaît pas ce SIREN
@@ -21,7 +27,7 @@ def chercher_entreprise(siren):
 
 
 def extraire_infos(entreprise):
-    """Garde les 3 informations utiles. Valeurs vides si entreprise vaut None."""
+    # Garde les 3 informations utiles. Valeurs vides si entreprise vaut None.
     infos = {"code_naf": None, "commune_siege": None, "tranche_effectif": None}
     if entreprise is None:
         return infos
@@ -34,10 +40,8 @@ def extraire_infos(entreprise):
 
 
 def enrichir(df):
-    """Ajoute code_naf, commune_siege et tranche_effectif au tableau.
-
-    Renvoie (tableau enrichi, nombre d'appels API, liste des SIREN sans résultat).
-    """
+    # Ajoute code_naf, commune_siege et tranche_effectif au tableau.
+    # Renvoie (tableau enrichi, nombre d'appels API, liste des SIREN sans résultat).
     infos_par_siren = {}  # un SIREN -> ses infos : une seule requête par SIREN
     appels = 0
     sans_resultat = []
